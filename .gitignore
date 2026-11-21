@@ -1,0 +1,15 @@
+.DS_Store
+.idea/
+.vscode/
+
+.env
+.env.*
+!.env.example
+
+backend/bin/
+*.test
+*.out
+coverage.txt
+
+frontend/node_modules/
+frontend/dist/
